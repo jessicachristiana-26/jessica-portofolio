@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Experience - Jessica</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">JC</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html" class="active">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="certificate.html">Certificate</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2 class="section-title fade-up">Experience</h2>
+
+    <div class="timeline">
+
+        <!-- 2023 - Present -->
+        <div class="timeline-item left fade-left">
+            <div class="timeline-content">
+                <h3>Microlearnable</h3>
+             <p class="timeline-date">2023 – Present</p>
+                <p><em>App Development · Dart Programming</em></p>
+                <p>
+                    Took an app development course covering design, development, and deployment 
+                    of mobile applications using Dart and Flutter, focusing on clean architecture 
+                    and logic building.
+                </p>
+            </div>
+        </div>
+
+        <!-- July 2026 -->
+        <div class="timeline-item right fade-right">
+            <div class="timeline-content">
+                <h3>IT Design Sprint</h3>
+              <p class="timeline-date">July 2026</strong></p>
+                <p><em>Participant</em></p>
+                <p>
+                    Participated in an IT Design Sprint program to enhance problem-solving, 
+                    teamwork, and creative thinking skills.
+                </p>
+            </div>
+        </div>
+
+        <!-- November 2024 -->
+        <div class="timeline-item left fade-left">
+            <div class="timeline-content">
+                <h3>NGET – UNESCO</h3>
+             <p class="timeline-date">November 2024</strong></p>
+                <p><em>Participant</em></p>
+                <p>
+                    Entrepreneurial participation in UNESCO’s NGET program, focusing on 
+                    innovation and technology-based solutions for global challenges.
+                </p>
+            </div>
+        </div>
+
+        <!-- Aug 2022 – Apr 2023 -->
+        <div class="timeline-item right fade-right">
+            <div class="timeline-content">
+                <h3>Laravel Web Project</h3>
+                 <p class="timeline-date">Aug 2022 – Apr 2023</strong></p>
+                <p><em>Web Development</em></p>
+                <p>
+                    Developed responsive Laravel web applications using MVC architecture, 
+                    prioritizing security, performance, and database management.
+                </p>
+            </div>
+        </div>
+
+        <!-- Jul 2021 – Jul 2022 -->
+        <div class="timeline-item left fade-left">
+            <div class="timeline-content">
+                <h3>Internship – Kecamatan Semarang Barat</h3>
+            <p class="timeline-date">Jul 2021 – Jul 2022</strong></p>
+                <p><em>Administrative & IT Support</em></p>
+                <p>
+                    Gained work experience in administrative management, document processing, 
+                    reporting, and data handling using Microsoft Office tools.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    2026 Jessica Christiana
+</footer>
+<!-- Floating Contact Button -->
+<div class="floating-contact" onclick="openContact()">
+    <i class="fas fa-paper-plane"></i>
+</div>
+
+<!-- Overlay -->
+<div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
+
+<!-- Contact Modal -->
+<div class="contact-modal" id="contactModal">
+    
+    <div class="modal-header">
+        <h3>Information Contact</h3>
+        <span class="close-btn" onclick="closeContact()">&times;</span>
+    </div>
+
+    <div class="modal-content">
+
+        <div class="contact-card">
+            <i class="fas fa-user"></i>
+            <div>
+                <small>Name</small>
+                <p>Jessica Christiana</p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <small>Email</small>
+                <p>
+                    <a href="mailto:jessicachristiana126@gmail.com">
+                        jessicachristiana126@gmail.com
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+                <small>WhatsApp</small>
+                <p>
+                    <a href="https://wa.me/6285722267594" target="_blank">
+                        0857 2226 7594
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-github"></i>
+            <div>
+                <small>GitHub</small>
+                <p>
+                    <a href="https://github.com/jessicachristiana-26" target="_blank">
+                        github.com/jessicachristiana-26
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <div>
+                <small>LinkedIn</small>
+                <p>
+                    <a href="https://www.linkedin.com/in/jessica-christiana-8678b6375/" target="_blank">
+                        Jessica Christiana
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openContact() {
+    document.getElementById("contactModal").classList.add("active");
+    document.getElementById("contactOverlay").classList.add("active");
+}
+
+function closeContact() {
+    document.getElementById("contactModal").classList.remove("active");
+    document.getElementById("contactOverlay").classList.remove("active");
+}
+</script>
+</body>
+</html>

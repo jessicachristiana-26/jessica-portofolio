@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About - Jessica</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">JC</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="certificate.html">Certificate</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="container about-section">
+
+    <h1 class="about-title">About Me</h1>
+    <p class="about-subtitle">A short story about my journey in technology</p>
+
+    <div class="about-card">
+        <p>
+            My name is <strong>Jessica Christiana</strong>, born in 2005. My interest in the world of technology began when I was in elementary school, especially through the ICT (Information and Communication Technology) subject. From that moment, my curiosity about computers and technology continued to grow.
+        </p>
+
+        <p>
+            After graduating from junior high school, I decided to continue my education at a vocational high school (SMK), majoring in <span class="highlight">Software Engineering</span>. There, I started learning programming, application development, website creation, and logical thinking as a programmer. This experience further strengthened my desire to pursue a career in the technology field.
+        </p>
+
+        <p>
+            Through hard work and consistent learning, I was awarded a <span class="highlight">100% full scholarship</span> to continue my studies at <strong>Jakarta International University</strong>, majoring in Information Technology (IT). During my studies, I learned a wide range of programming languages and technologies, including web development, databases, software engineering, microcontrollers such as Arduino, and modern technology-based system development including <strong>AWS</strong> and <strong>ABAP</strong>.
+        </p>
+
+        <p>
+            I enjoy continuously learning new things, developing my skills, and working on challenging projects. For me, technology is not just about writing code, but also about creating <span class="highlight">meaningful and impactful solutions</span>.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    2026 Jessica Christiana
+</footer>
+<!-- Floating Contact Button -->
+<div class="floating-contact" onclick="openContact()">
+    <i class="fas fa-paper-plane"></i>
+</div>
+
+<!-- Overlay -->
+<div class="contact-overlay" id="contactOverlay" onclick="closeContact()"></div>
+
+<!-- Contact Modal -->
+<div class="contact-modal" id="contactModal">
+    
+    <div class="modal-header">
+        <h3>Information Contact</h3>
+        <span class="close-btn" onclick="closeContact()">&times;</span>
+    </div>
+
+    <div class="modal-content">
+
+        <div class="contact-card">
+            <i class="fas fa-user"></i>
+            <div>
+                <small>Name</small>
+                <p>Jessica Christiana</p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <small>Email</small>
+                <p>
+                    <a href="mailto:jessicachristiana126@gmail.com">
+                        jessicachristiana126@gmail.com
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+                <small>WhatsApp</small>
+                <p>
+                    <a href="https://wa.me/6285722267594" target="_blank">
+                        0857 2226 7594
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-github"></i>
+            <div>
+                <small>GitHub</small>
+                <p>
+                    <a href="https://github.com/jessicachristiana-26" target="_blank">
+                        github.com/jessicachristiana-26
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <div>
+                <small>LinkedIn</small>
+                <p>
+                    <a href="https://www.linkedin.com/in/jessica-christiana-8678b6375/" target="_blank">
+                        Jessica Christiana
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openContact() {
+    document.getElementById("contactModal").classList.add("active");
+    document.getElementById("contactOverlay").classList.add("active");
+}
+
+function closeContact() {
+    document.getElementById("contactModal").classList.remove("active");
+    document.getElementById("contactOverlay").classList.remove("active");
+}
+</script>
+</body>
+</html>
